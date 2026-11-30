@@ -1,4 +1,4 @@
-# Model catalog check — 2026-11-23
+# Model catalog check — 2026-11-30
 
 ## Unknown ids — BLOCKING
 
